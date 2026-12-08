@@ -23,4 +23,4 @@ OpenPBR 是一個開放、基於物理基礎的表面著色模型，旨在提供
 
 >[!TIP]
 >
-> 參考[進階材料文件](create-advanced-materials/advanced-materials.md)，了解如何使用模糊](create-advanced-materials/fuzz.md)、[次表面](create-advanced-materials/subsurface.md)[和塗層](create-advanced-materials/coating.md)等通道[。
+> 參考[進階材料文件](create-advanced-materials/advanced-materials.md)，了解如何使用模糊[&#128279;](create-advanced-materials/fuzz.md)、[次表面](create-advanced-materials/subsurface.md) [和塗層](create-advanced-materials/coating.md)等通道。
