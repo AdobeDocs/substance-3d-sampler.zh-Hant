@@ -2,7 +2,8 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: ab7411cfc93cee144b922981f1b32341985b6ea6
+flush-attempt: please work?
+source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
 workflow-type: tm+mt
 source-wordcount: '623'
 ht-degree: 7%
