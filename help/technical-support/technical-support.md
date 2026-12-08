@@ -2,8 +2,8 @@
 helpx_url: "https://helpx.adobe.com/tw/substance-3d-sampler/technical-support.html"
 description: 取得 Substance 3D Sampler 的技術支援資源，尋找常見問題解答及故障排除指南。
 title: 技術支援
-hold: true
-source-git-commit: 8b2438eb381e35c19ab379a5fc14c962fd5b9b0a
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '68'
 ht-degree: 0%

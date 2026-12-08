@@ -2,8 +2,8 @@
 helpx_url: "https://helpx.adobe.com/tw/substance-3d-sampler/interface/sidebars.html"
 description: 了解 Substance 3D Sampler 介面中的左右側邊欄，以導航工具、面板及應用程式功能。
 title: 側欄
-hold: true
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '358'
 ht-degree: 2%

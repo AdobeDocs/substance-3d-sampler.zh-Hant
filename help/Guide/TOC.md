@@ -2,10 +2,10 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+source-git-commit: ab7411cfc93cee144b922981f1b32341985b6ea6
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 6%
+source-wordcount: '623'
+ht-degree: 7%
 ---
 
 # Substance 3D Sampler {#using}
@@ -56,6 +56,8 @@ ht-degree: 6%
     + [匯出面板](/help/interface/panels/share-panel.md)
     + [實體尺寸面板](/help/interface/panels/physical-size-panel.md)
     + [Exposed Parameters 面板](/help/interface/panels/exposed-parameters-panel.md)
+    + [材質預設集](/help/interface/panels/material-presets.md)
+    + {hide-from-toc}[著色器設定面板](/help/interface/panels/shader-settings-panel.md)
   + 工具與小工具{#tools-and-widgets}
     + [工具與小工具概覽](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [滑桿](/help/interface/tools-and-widgets/sliders.md)
@@ -152,7 +154,7 @@ ht-degree: 6%
     + [灰塵](/help/filters/wear-and-finish/dust.md)
     + [侵蝕](/help/filters/wear-and-finish/erode.md)
     + [金屬表面處理](/help/filters/wear-and-finish/metal-finish.md)
-    + {hide-from-toc}[木質表面處理](/help/filters/wear-and-finish/wood-finish.md)
+    + [木質表面處理](/help/filters/wear-and-finish/wood-finish.md)
     + [苔蘚](/help/filters/wear-and-finish/moss.md)
     + [氧化](/help/filters/wear-and-finish/oxidate.md)
     + [塗料](/help/filters/wear-and-finish/paint.md)
@@ -174,6 +176,8 @@ ht-degree: 6%
   + [作為點陣圖使用](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe 標準資料](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
+  + [基材](/help/features-and-workflows/base-material.md)
+  + {hide-from-toc}[生成式工作流程](/help/features-and-workflows/generative-workflows.md)
   + 先進材料{#advanced-materials}
     + [建立進階材料](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
@@ -193,46 +197,37 @@ ht-degree: 6%
   + [Tajima Exporter 外掛](/help/pipeline-and-integrations/tajima-exporter-plugin.md)
 + 技術支援{#technical-support}
   + [技術支援概覽](/help/technical-support/technical-support.md)
-  + {hide-from-toc}[效能模式](/help/technical-support/performance-mode.md)
-  + {hide-from-toc}[低規格模式](/help/technical-support/low-spec-mode.md)
+  + [效能模式](/help/technical-support/performance-mode.md)
+  + [低規格模式](/help/technical-support/low-spec-mode.md)
   + {hide-from-toc}[回報錯誤](/help/getting-started/report-a-bug.md)
   + [匯出日誌檔](/help/technical-support/exporting-the-log-file.md)
   + 配置{#configuration}
-    + [設定概述](/help/technical-support/configuration/configuration.md)
     + [擷取安裝路徑](/help/technical-support/configuration/retrieving-the-installation-path.md)
     + [更新檢查器](/help/technical-support/configuration/update-checker.md)
     + [NVIDIA 驅動程式設定](/help/technical-support/configuration/nvidia-driver-settings.md)
     + [Linux 上的 3D 擷取設定](/help/technical-support/configuration/3d-capture-set-up-on-linux.md)
-  + 技術問題{#technical-issues}
-    + [技術問題概覽](/help/technical-support/technical-issues/technical-issues.md)
   + 資料或專案問題{#data-or-project-issues}
-    + [資料或專案議題概覽](/help/technical-support/technical-issues/data-or-project-issues/data-or-project-issues.md)
     + [在 Substance 3D Sampler 中匯入 Substance Alchemist 專案](/help/technical-support/technical-issues/data-or-project-issues/import-substance-alchemist-projects-in-substance-3d-sampler.md)
   + 濾波器問題{#filter-issues}
-    + [篩選問題概覽](/help/technical-support/technical-issues/filter-issues/filter-issues.md)
     + [圖片與材質與 Delighter 均不見](/help/technical-support/technical-issues/filter-issues/image-to-material-and-delighter-are-missing.md)
     + [影像轉實體視覺瑕疵](/help/technical-support/technical-issues/filter-issues/image-to-material-visual-artefacts.md)
   + 介面問題{#interface-issues}
-    + [介面問題概覽](/help/technical-support/technical-issues/interface-issues/interface-issues.md)
     + [字型顯示不正確](/help/technical-support/technical-issues/interface-issues/fonts-are-not-displayed-correctly.md)
     + [主介面透明](/help/technical-support/technical-issues/interface-issues/main-interface-is-transparent.md)
   + 效能問題{#performance-issues}
-    + [效能問題概覽](/help/technical-support/technical-issues/performance-issues/performance-issues.md)
     + [第一次開啟色彩選擇器需要很長時間](/help/technical-support/technical-issues/performance-issues/color-picker-takes-long-time-to-open-the-first-time.md)
     + [與圖層堆疊或其他元素互動時介面延遲](/help/technical-support/technical-issues/performance-issues/interface-lags-when-interacting-with-the-layer-stack-or-other-elements.md)
   + 穩定性問題{#stability-issues}
-    + [穩定性問題概覽](/help/technical-support/technical-issues/stability-issues/stability-issues.md)
     + [匯出材質時當機](/help/technical-support/technical-issues/stability-issues/crash-when-exporting-a-material.md)
     + [使用影像到材質或 Delighter 時當機](/help/technical-support/technical-issues/stability-issues/crash-when-using-the-image-to-material-or-delighter.md)
   + 啟動問題{#startup-issues}
-    + [啟動問題概覽](/help/technical-support/technical-issues/startup-issues/startup-issues.md)
     + [應用程式無法在 Linux 上啟動](/help/technical-support/technical-issues/startup-issues/application-doesn-t-start-on-linux.md)
     + [開機時當機 - 舊版 OBS](/help/technical-support/technical-issues/startup-issues/crash-at-start-up-old-obs-version.md)
 + 發行說明{#release-notes}
   + [發行說明概述](/help/release-notes/release-notes.md)
   + [所有變更](/help/release-notes/all-changes.md)
   + [Beta](/help/release-notes/beta-version.md)
-  + {hide-from-toc}[版本 6.1](/help/release-notes/version-6-1.md)
+  + [版本 6.1](/help/release-notes/version-6-1.md)
   + [版本 6.0](/help/release-notes/version-6-0.md)
   + [版本 5.1](/help/release-notes/version-5-1-substance-3d-sampler.md)
   + [版本 5.0](/help/release-notes/version-5-0-substance-3d-sampler.md)
