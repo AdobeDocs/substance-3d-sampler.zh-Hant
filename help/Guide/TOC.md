@@ -2,7 +2,8 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: ab7411cfc93cee144b922981f1b32341985b6ea6
+flush-attempt: please work?
+source-git-commit: 35da2f5756b0bb2ec01fb744ec328a15e12f19e1
 workflow-type: tm+mt
 source-wordcount: '623'
 ht-degree: 7%
@@ -113,7 +114,7 @@ ht-degree: 7%
     + [頻道生成](/help/filters/tools/channels-generation.md)
     + [頻道切換](/help/filters/tools/channel-switch.md)
     + [複製印章](/help/filters/tools/clone-stamp.md)
-    + {hide-from-toc}[內容感知填充](/help/filters/tools/content-aware-fill.md)
+    + [內容感知填充](/help/filters/tools/content-aware-fill.md)
     + [裁切工具](/help/filters/tools/crop-tool.md)
     + [Delight - AI 驅動](/help/filters/tools/delight-ai-powered.md)
     + [高度與 AO](/help/filters/tools/height-to-ao.md)
@@ -127,7 +128,7 @@ ht-degree: 7%
     + [透視轉換](/help/filters/tools/perspective-correction.md)
     + [鋪磚](/help/filters/tools/tiling.md)
     + [變形](/help/filters/tools/transform.md)
-    + {hide-from-toc}[油漆扭曲](/help/filters/tools/paint-warp.md)
+    + [油漆扭曲](/help/filters/tools/paint-warp.md)
     + [Warp](/help/filters/tools/warp.md)
     + [Warp Transform](/help/filters/tools/warp-transform.md)
     + [高級化](/help/filters/tools/upscale.md)
