@@ -1,9 +1,9 @@
 ---
-helpx_url: "https://helpx.adobe.com/tw/substance-3d-sampler/interface/sidebars.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/sidebars.html"
 description: 了解 Substance 3D Sampler 介面中的左右側邊欄，以導航工具、面板及應用程式功能。
 title: 側欄
-hold: true
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '358'
 ht-degree: 2%
@@ -21,7 +21,7 @@ Sampler 有兩個側邊欄，左側 **邊欄** 和 **右側側邊欄**。
 
 * **新增與匯入內容**：匯入圖片並選擇它們如何整合到您的專案中。
 * **瀏覽 3D 資產**：在 Creative Cloud 桌面版中存取數千個來自 Substance 3D 資產的素材。
-* 快速操作&#x200B;**&#x200B;**：一組快速達成特定目標的行動。[了解更多關於快速動作的資訊&#x200B;**&#x200B;**](../features-and-workflows/quick-actions.md)**。**
+* 快速操作&#x200B;****：一組快速達成特定目標的行動。[了解更多關於快速動作的資訊&#x200B;****](../features-and-workflows/quick-actions.md)**。**
 * 快速存取篩選器。
 * 關閉後重新開啟下列面板：
   * **快速動作面板**。

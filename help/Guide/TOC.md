@@ -2,9 +2,9 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 7%
 ---
 
@@ -57,7 +57,7 @@ ht-degree: 7%
     + [實體尺寸面板](/help/interface/panels/physical-size-panel.md)
     + [Exposed Parameters 面板](/help/interface/panels/exposed-parameters-panel.md)
     + [材質預設集](/help/interface/panels/material-presets.md)
-    + [著色器設定面板](/help/interface/panels/shader-settings-panel.md)
+    + {hide-from-toc}[著色器設定面板](/help/interface/panels/shader-settings-panel.md)
   + 工具與小工具{#tools-and-widgets}
     + [工具與小工具概覽](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [滑桿](/help/interface/tools-and-widgets/sliders.md)
@@ -154,7 +154,7 @@ ht-degree: 7%
     + [灰塵](/help/filters/wear-and-finish/dust.md)
     + [侵蝕](/help/filters/wear-and-finish/erode.md)
     + [金屬表面處理](/help/filters/wear-and-finish/metal-finish.md)
-    + {hide-from-toc}[木質表面處理](/help/filters/wear-and-finish/wood-finish.md)
+    + [木質表面處理](/help/filters/wear-and-finish/wood-finish.md)
     + [苔蘚](/help/filters/wear-and-finish/moss.md)
     + [氧化](/help/filters/wear-and-finish/oxidate.md)
     + [塗料](/help/filters/wear-and-finish/paint.md)
@@ -176,8 +176,8 @@ ht-degree: 7%
   + [作為點陣圖使用](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe 標準資料](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
-  + [作為點陣圖使用](/help/features-and-workflows/base-material.md)
-  + [生成式工作流程](/help/features-and-workflows/generative-workflows.md)
+  + [基材](/help/features-and-workflows/base-material.md)
+  + {hide-from-toc}[生成式工作流程](/help/features-and-workflows/generative-workflows.md)
   + [效能模式](/help/features-and-workflows/performance-mode.md)
   + 先進材料{#advanced-materials}
     + [建立進階材料](../features-and-workflows/create-advanced-materials/advanced-materials.md)
@@ -198,8 +198,8 @@ ht-degree: 7%
   + [Tajima Exporter 外掛](/help/pipeline-and-integrations/tajima-exporter-plugin.md)
 + 技術支援{#technical-support}
   + [技術支援概覽](/help/technical-support/technical-support.md)
-  + {hide-from-toc}[效能模式](/help/technical-support/performance-mode.md)
-  + {hide-from-toc}[低規格模式](/help/technical-support/low-spec-mode.md)
+  + [效能模式](/help/technical-support/performance-mode.md)
+  + [低規格模式](/help/technical-support/low-spec-mode.md)
   + {hide-from-toc}[回報錯誤](/help/getting-started/report-a-bug.md)
   + [匯出日誌檔](/help/technical-support/exporting-the-log-file.md)
   + 配置{#configuration}
@@ -237,7 +237,7 @@ ht-degree: 7%
   + [發行說明概述](/help/release-notes/release-notes.md)
   + [所有變更](/help/release-notes/all-changes.md)
   + [Beta](/help/release-notes/beta-version.md)
-  + {hide-from-toc}[版本 6.1](/help/release-notes/version-6-1.md)
+  + [版本 6.1](/help/release-notes/version-6-1.md)
   + [版本 6.0](/help/release-notes/version-6-0.md)
   + [版本 5.1](/help/release-notes/version-5-1-substance-3d-sampler.md)
   + [版本 5.0](/help/release-notes/version-5-0-substance-3d-sampler.md)

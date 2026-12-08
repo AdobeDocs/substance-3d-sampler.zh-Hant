@@ -1,8 +1,8 @@
 ---
 title: 低規格模式
 description: 了解低規格模式，當硬體不符合最低系統需求時，Sampler 會啟用此功能。
-hold: true
-source-git-commit: 59761aab02bff266047813f1714e3f53ddcb805c
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '222'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ![](../assets/low-spec-mode-export-message.png)
 
-*此訊息會在低&#x200B;**規格模式下**&#x200B;顯示&#x200B;**於匯出視窗**&#x200B;中，以提供額外資訊。*
+*此訊息會在低&#x200B;**規格模式下**顯示&#x200B;**於匯出視窗**中，以提供額外資訊。*
 
 ## 我要怎麼判斷低規格模式是否啟用？
 
