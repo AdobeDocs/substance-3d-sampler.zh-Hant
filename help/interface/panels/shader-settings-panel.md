@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/panels/shader-settings-panel.html"
+helpx_url: "https://helpx.adobe.com/tw/substance-3d-sampler/interface/panels/shader-settings-panel.html"
 breadcrumb-title: ""
 description: 了解如何在 Substance 3D 取樣器中使用著色器設定面板來設定材質著色器的屬性與渲染選項。
 helpx_creative_field: ""
