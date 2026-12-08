@@ -2,9 +2,9 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
+source-git-commit: ab7411cfc93cee144b922981f1b32341985b6ea6
 workflow-type: tm+mt
-source-wordcount: '652'
+source-wordcount: '623'
 ht-degree: 7%
 ---
 
@@ -178,7 +178,6 @@ ht-degree: 7%
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
   + [基材](/help/features-and-workflows/base-material.md)
   + {hide-from-toc}[生成式工作流程](/help/features-and-workflows/generative-workflows.md)
-  + [效能模式](/help/features-and-workflows/performance-mode.md)
   + 先進材料{#advanced-materials}
     + [建立進階材料](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
@@ -203,34 +202,25 @@ ht-degree: 7%
   + {hide-from-toc}[回報錯誤](/help/getting-started/report-a-bug.md)
   + [匯出日誌檔](/help/technical-support/exporting-the-log-file.md)
   + 配置{#configuration}
-    + [設定概述](/help/technical-support/configuration/configuration.md)
     + [擷取安裝路徑](/help/technical-support/configuration/retrieving-the-installation-path.md)
     + [更新檢查器](/help/technical-support/configuration/update-checker.md)
     + [NVIDIA 驅動程式設定](/help/technical-support/configuration/nvidia-driver-settings.md)
     + [Linux 上的 3D 擷取設定](/help/technical-support/configuration/3d-capture-set-up-on-linux.md)
-  + 技術問題{#technical-issues}
-    + [技術問題概覽](/help/technical-support/technical-issues/technical-issues.md)
   + 資料或專案問題{#data-or-project-issues}
-    + [資料或專案議題概覽](/help/technical-support/technical-issues/data-or-project-issues/data-or-project-issues.md)
     + [在 Substance 3D Sampler 中匯入 Substance Alchemist 專案](/help/technical-support/technical-issues/data-or-project-issues/import-substance-alchemist-projects-in-substance-3d-sampler.md)
   + 濾波器問題{#filter-issues}
-    + [篩選問題概覽](/help/technical-support/technical-issues/filter-issues/filter-issues.md)
     + [圖片與材質與 Delighter 均不見](/help/technical-support/technical-issues/filter-issues/image-to-material-and-delighter-are-missing.md)
     + [影像轉實體視覺瑕疵](/help/technical-support/technical-issues/filter-issues/image-to-material-visual-artefacts.md)
   + 介面問題{#interface-issues}
-    + [介面問題概覽](/help/technical-support/technical-issues/interface-issues/interface-issues.md)
     + [字型顯示不正確](/help/technical-support/technical-issues/interface-issues/fonts-are-not-displayed-correctly.md)
     + [主介面透明](/help/technical-support/technical-issues/interface-issues/main-interface-is-transparent.md)
   + 效能問題{#performance-issues}
-    + [效能問題概覽](/help/technical-support/technical-issues/performance-issues/performance-issues.md)
     + [第一次開啟色彩選擇器需要很長時間](/help/technical-support/technical-issues/performance-issues/color-picker-takes-long-time-to-open-the-first-time.md)
     + [與圖層堆疊或其他元素互動時介面延遲](/help/technical-support/technical-issues/performance-issues/interface-lags-when-interacting-with-the-layer-stack-or-other-elements.md)
   + 穩定性問題{#stability-issues}
-    + [穩定性問題概覽](/help/technical-support/technical-issues/stability-issues/stability-issues.md)
     + [匯出材質時當機](/help/technical-support/technical-issues/stability-issues/crash-when-exporting-a-material.md)
     + [使用影像到材質或 Delighter 時當機](/help/technical-support/technical-issues/stability-issues/crash-when-using-the-image-to-material-or-delighter.md)
   + 啟動問題{#startup-issues}
-    + [啟動問題概覽](/help/technical-support/technical-issues/startup-issues/startup-issues.md)
     + [應用程式無法在 Linux 上啟動](/help/technical-support/technical-issues/startup-issues/application-doesn-t-start-on-linux.md)
     + [開機時當機 - 舊版 OBS](/help/technical-support/technical-issues/startup-issues/crash-at-start-up-old-obs-version.md)
 + 發行說明{#release-notes}
