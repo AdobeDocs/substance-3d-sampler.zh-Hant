@@ -2,10 +2,10 @@
 user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+source-git-commit: 9baddda65ee90de68988da12b39d7fae21280731
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 6%
+source-wordcount: '653'
+ht-degree: 7%
 ---
 
 # Substance 3D Sampler {#using}
@@ -56,6 +56,8 @@ ht-degree: 6%
     + [匯出面板](/help/interface/panels/share-panel.md)
     + [實體尺寸面板](/help/interface/panels/physical-size-panel.md)
     + [Exposed Parameters 面板](/help/interface/panels/exposed-parameters-panel.md)
+    + [材質預設集](/help/interface/panels/material-presets.md)
+    + [著色器設定面板](/help/interface/panels/shader-settings-panel.md)
   + 工具與小工具{#tools-and-widgets}
     + [工具與小工具概覽](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [滑桿](/help/interface/tools-and-widgets/sliders.md)
@@ -174,6 +176,9 @@ ht-degree: 6%
   + [作為點陣圖使用](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe 標準資料](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
+  + [作為點陣圖使用](/help/features-and-workflows/base-material.md)
+  + [生成式工作流程](/help/features-and-workflows/generative-workflows.md)
+  + [效能模式](/help/features-and-workflows/performance-mode.md)
   + 先進材料{#advanced-materials}
     + [建立進階材料](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
